@@ -1,0 +1,12 @@
+# dsh-lore bundle patch.
+#
+#   root      记忆库根目录；留空自动找 <工作目录>/.memory → ~/.memory
+#   topN      默认返回几条，5
+#   minScore  命中分数下限，1.5（调高更严）
+- insert:
+    - id: dsh-lore-search
+      name: dsh-lore-search
+      config:
+        root: ""
+        topN: 5
+        minScore: 1.5

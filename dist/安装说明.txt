@@ -1,0 +1,16 @@
+DSH 插件两个：dsh-lore-search、dsh-card-preflight
+2026-11-27 打包
+
+装法（本地 tgz）：
+  npm install -g <tgz 的路径>
+或者解开放进 ~/.dsh/plugins/ 下（目录名要和包名一致），再重启 DSH。
+
+dsh-lore-search
+  按条目检索长期记忆：把记忆页按标题切成条目，先用关键词命中条目，再取全文。
+  比按页检索细一层，适合 log.md 这种几百条的长页。
+
+dsh-card-preflight
+  开工前先翻卡：把 procedures/*.md 的经验卡做成 preflight 工具，命中记账、帮上记账。
+  支持 helped 回写、stats 战绩。
+
+两个都零依赖，只要 DSH >= 0.2.1-rc.4。

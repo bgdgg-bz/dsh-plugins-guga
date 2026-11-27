@@ -1,0 +1,14 @@
+# dsh-preflight bundle patch.
+#
+# 一行 insert 把宿主半段挂成独立的 Loader 行。
+# config 全部可选，改成 {} 就是全用默认值：
+#   dir       卡片目录，留空自动找 <工作目录>/procedures → ~/.dsh/procedures
+#   stateDir  台账与日志目录，默认 ~/.dsh/preflight
+#   topN      最多返回几张卡，默认 6
+- insert:
+    - id: dsh-card-preflight
+      name: dsh-card-preflight
+      config:
+        dir: ""
+        stateDir: ""
+        topN: 6
